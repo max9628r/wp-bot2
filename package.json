@@ -1,0 +1,14 @@
+{
+  "name": "wp-bot2",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node ZERRY-BOT.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@hapi/boom": "latest",
+    "pino": "latest",
+    "node-gtts": "latest"
+  }
+}
