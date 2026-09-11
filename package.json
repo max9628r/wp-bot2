@@ -10,5 +10,6 @@
     "@hapi/boom": "latest",
     "pino": "latest",
     "node-gtts": "latest"
+    "node-cache": "latest",
   }
 }
