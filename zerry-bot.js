@@ -3890,7 +3890,9 @@ send !menu to see commands
 `);
 
 const botManager = new BotManager();
-await botManager.restoreSavedBots();
+await (async () => {
+  await botManager.restoreSavedBots();
+})();
 rl.close();
 
 console.log(`\n✅ connected`);
