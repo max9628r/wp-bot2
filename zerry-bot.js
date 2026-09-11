@@ -3890,7 +3890,7 @@ send !menu to see commands
 `);
 
 const botManager = new BotManager();
-await (async () => {
+(async () => {
   await botManager.restoreSavedBots();
 })();
 rl.close();
