@@ -458,7 +458,7 @@ const replyMessages = {
     invalidNcNumber: '❌ 𝙸𝙽𝚅𝙰𝙻𝙸𝙳 𝙽𝙲 𝙽𝚄𝙼𝙱𝙴𝚁 𝚄𝚂𝙴 𝙽𝙲1 𝚃𝙾 𝙽𝙲100',
     usage: '📝 𝚄𝚂𝙰𝙶𝙴',
     activeBots: '🤖 𝙰𝙲𝚃𝙸𝚅𝙴 𝙱𝙾𝚃𝚂',
-    ZERRY₩Status: '📊 ZERRY₩ 𝚂𝚃𝙰𝚃𝚄𝚂',
+    zerryStatus: '📊 zerry 𝚂𝚃𝙰𝚃𝚄𝚂',
     individualNc: '𝚒𝚗𝚍𝚒𝚟𝚒𝚍𝚞𝚊𝚕 𝚗𝚌',
     constantText: '𝚌𝚘𝚗𝚜𝚝𝚊𝚗𝚝 𝚝𝚎𝚡𝚝',
     tripleAttacks: '𝚝𝚛𝚒𝚙𝚕𝚎 𝚊𝚝𝚝𝚊𝚌𝚔𝚜',
