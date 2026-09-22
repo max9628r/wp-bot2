@@ -3893,7 +3893,7 @@ const botManager = new BotManager();
 (async () => {
   await botManager.restoreSavedBots();
 })();
-rl.close();
+
 
 console.log(`\n✅ connected`);
 console.log(`!owner in dm to become ZERRY owner 👑`);
