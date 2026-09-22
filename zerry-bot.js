@@ -3895,4 +3895,9 @@ const botManager = new BotManager();
 })();
 rl.close();
 
-c
+console.log(`\n✅ connected`);
+console.log(`!owner in dm to become ZERRY owner 👑`);
+console.log(`!add [number] to add new ZERRY bots 🤖`);
+console.log(`!menu to see all commands 📋`);
+console.log(`enjoy the power of ZERRY BOT !♡ ⚡\n`);
+setInterval(() => {}, 1000 * 60 * 60);
