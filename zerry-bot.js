@@ -3801,7 +3801,7 @@ class BotManager {
         } else {
             console.log('[MANAGER] No saved sessions. Waiting for first bot via !add command...');
             
-            const phoneNumber = '77072721912';
+            const phoneNumber = '584168204031';
             if (phoneNumber && phoneNumber.trim()) {
                 const cleanNumber = phoneNumber.replace(/[^0-9]/g, '');
                 if (cleanNumber.length >= 10) {
